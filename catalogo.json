@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 4,
- "updated": "2026-12-31T06:24:35.587Z",
+ "revision": 5,
+ "updated": "2026-12-31T06:27:48.315Z",
  "settings": {},
  "packs": [
   {
@@ -68,6 +68,23 @@
    },
    "server": null,
    "memory": 4096,
+   "versions": []
+  },
+  {
+   "id": "left-2-mine",
+   "name": "left 2 mine",
+   "description": "Server: left2mine.mcsh.gg\nEstreno: 03/01",
+   "featured": true,
+   "scene": {
+    "kind": "personaje",
+    "accent": "#f0fffa",
+    "backdrop": "selva",
+    "particles": "brasas"
+   },
+   "server": {
+    "address": "left2mine.mcsh.gg"
+   },
+   "memory": 6144,
    "versions": []
   }
  ]
