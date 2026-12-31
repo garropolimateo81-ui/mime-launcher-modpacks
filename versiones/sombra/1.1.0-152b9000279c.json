@@ -1,0 +1,25 @@
+{
+ "id": "1.1.0",
+ "minecraft": "1.21.1",
+ "loader": {
+  "kind": "fabric",
+  "version": "0.20.1"
+ },
+ "files": [
+  {
+   "path": "mods/alma-sombria-1.1.0.jar",
+   "sha1": "555f06ea337cb7c088cdb901b082af0c04c46d99",
+   "size": 354997,
+   "url": "https://github.com/garropolimateo81-ui/mime-launcher-modpacks/releases/download/archivos/555f06ea337c-alma-sombria-1.1.0.jar",
+   "name": "Alma Sombría 1.1.0"
+  },
+  {
+   "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+   "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+   "size": 2453994,
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+   "name": "Fabric API 0.116.19",
+   "project": "P7dR8mSH"
+  }
+ ]
+}

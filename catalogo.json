@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "revision": 1,
+ "updated": "2026-12-31T05:58:46.279Z",
+ "settings": {},
+ "packs": [
+  {
+   "id": "sombra",
+   "name": "Sombra",
+   "description": "Absorbé un alma sombría y convertite en sombra. Volás a toda velocidad y volvés sombra a las criaturas y los bloques.",
+   "featured": true,
+   "scene": {
+    "kind": "sombra"
+   },
+   "server": null,
+   "memory": 4096,
+   "versions": [
+    {
+     "id": "1.1.0",
+     "date": "2026-12-30T12:00:00.000Z",
+     "notes": "Alma Sombría 1.1.0.",
+     "minecraft": "1.21.1",
+     "loader": {
+      "kind": "fabric",
+      "version": "0.20.1"
+     },
+     "size": 2808991,
+     "files": 2,
+     "manifest": "versiones/sombra/1.1.0-152b9000279c.json",
+     "hash": "152b9000279c"
+    }
+   ]
+  },
+  {
+   "id": "corazon-de-mime",
+   "name": "Corazón de Mime",
+   "description": "El Dragón del abismo y el Zombi mutante cuidan el corazón. Y el ojo ya te está viendo.",
+   "featured": true,
+   "scene": {
+    "kind": "corazon"
+   },
+   "server": null,
+   "memory": 4096,
+   "versions": [
+    {
+     "id": "0.0.1",
+     "date": "2026-12-30T12:00:00.000Z",
+     "notes": "prueba de luncher",
+     "minecraft": "1.21.1",
+     "loader": {
+      "kind": "fabric",
+      "version": "0.20.1"
+     },
+     "size": 425464224,
+     "files": 138,
+     "manifest": "versiones/corazon-de-mime/0.0.1-f03631ae1986.json",
+     "hash": "f03631ae1986"
+    }
+   ]
+  },
+  {
+   "id": "desafio",
+   "name": "Desafío",
+   "description": "La ruleta gira y decide qué te toca. Aguantá lo que salga.",
+   "featured": true,
+   "scene": {
+    "kind": "desafio"
+   },
+   "server": null,
+   "memory": 4096,
+   "versions": []
+  }
+ ]
+}
