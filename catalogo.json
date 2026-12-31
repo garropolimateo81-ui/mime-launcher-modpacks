@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 1,
- "updated": "2026-12-31T05:58:46.279Z",
+ "revision": 2,
+ "updated": "2026-12-31T06:01:52.048Z",
  "settings": {},
  "packs": [
   {
@@ -51,10 +51,10 @@
       "kind": "fabric",
       "version": "0.20.1"
      },
-     "size": 425464224,
-     "files": 138,
-     "manifest": "versiones/corazon-de-mime/0.0.1-f03631ae1986.json",
-     "hash": "f03631ae1986"
+     "size": 388475826,
+     "files": 135,
+     "manifest": "versiones/corazon-de-mime/0.0.1-edfb74c40685.json",
+     "hash": "edfb74c40685"
     }
    ]
   },
