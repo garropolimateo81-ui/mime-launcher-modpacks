@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 5,
- "updated": "2026-12-31T06:27:48.315Z",
+ "revision": 6,
+ "updated": "2026-12-31T06:40:04.810Z",
  "settings": {},
  "packs": [
   {
@@ -85,7 +85,22 @@
     "address": "left2mine.mcsh.gg"
    },
    "memory": 6144,
-   "versions": []
+   "versions": [
+    {
+     "id": "1.0.0",
+     "date": "2026-12-31T06:28:19.376Z",
+     "notes": "inspirado en left 4 dead",
+     "minecraft": "1.21.1",
+     "loader": {
+      "kind": "neoforge",
+      "version": "21.1.269"
+     },
+     "size": 60351647,
+     "files": 1,
+     "manifest": "versiones/left-2-mine/1.0.0-dced5cf75053.json",
+     "hash": "dced5cf75053"
+    }
+   ]
   }
  ]
 }

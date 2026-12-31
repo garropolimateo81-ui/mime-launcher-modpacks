@@ -1,0 +1,17 @@
+{
+ "id": "1.0.0",
+ "minecraft": "1.21.1",
+ "loader": {
+  "kind": "neoforge",
+  "version": "21.1.269"
+ },
+ "files": [
+  {
+   "path": "mods/left2mine-1.21.1-2.0.8.jar",
+   "sha1": "a20eca753eb94355d8620b701ec765ac8327e32f",
+   "size": 60351647,
+   "url": "https://github.com/garropolimateo81-ui/mime-launcher-modpacks/releases/download/archivos/a20eca753eb9-left2mine-1.21.1-2.0.8.jar",
+   "name": "Left 2 Mine 1.21.1-2.0.8"
+  }
+ ]
+}
