@@ -1,7 +1,7 @@
 {
  "format": 1,
- "revision": 2,
- "updated": "2026-12-31T06:01:52.048Z",
+ "revision": 3,
+ "updated": "2026-12-31T06:07:35.841Z",
  "settings": {},
  "packs": [
   {
@@ -43,18 +43,18 @@
    "memory": 4096,
    "versions": [
     {
-     "id": "0.0.1",
-     "date": "2026-12-30T12:00:00.000Z",
-     "notes": "prueba de luncher",
+     "id": "1.0.0",
+     "date": "2026-12-31T06:04:41.365Z",
+     "notes": "test",
      "minecraft": "1.21.1",
      "loader": {
       "kind": "fabric",
       "version": "0.20.1"
      },
-     "size": 388475826,
+     "size": 388333704,
      "files": 135,
-     "manifest": "versiones/corazon-de-mime/0.0.1-edfb74c40685.json",
-     "hash": "edfb74c40685"
+     "manifest": "versiones/corazon-de-mime/1.0.0-c643f02f9a4e.json",
+     "hash": "c643f02f9a4e"
     }
    ]
   },
